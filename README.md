@@ -47,8 +47,3 @@ Campus libraries frequently face operational bottlenecks during peak hours due t
 ---
 
 ## Getting Started
-
-1. **Clone the repository**
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/ShelfSense.git
-   cd ShelfSense
